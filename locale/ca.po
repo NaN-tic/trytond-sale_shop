@@ -112,7 +112,7 @@ msgstr "Botigues"
 
 msgctxt "model:ir.rule.group,name:rule_group_sale"
 msgid "Sale Shop Rule"
-msgstr ""
+msgstr "Regla de la botiga"
 
 msgctxt "model:ir.ui.menu,name:menu_sale_shop"
 msgid "Shops"
@@ -165,3 +165,31 @@ msgstr "Informació comercial"
 msgctxt "view:sale.shop:"
 msgid "Users"
 msgstr "Usuaris"
+
+msgctxt "help:ir.rule,domain:"
+msgid ""
+"\n"
+"- \"shops\" from the current user"
+msgstr ""
+"\n"
+"- \"shops\" de l'usuari actual"
+
+msgctxt "model:ir.rule.group,name:rule_group_sale_companies"
+msgid "Sale Shop Rule"
+msgstr "Regla de la botiga"
+
+msgctxt "model:sale.shop,string:"
+msgid "Sale Shop"
+msgstr "Botiga"
+
+msgctxt "model:sale.shop-res.user,string:"
+msgid "Sale Shop - User"
+msgstr "Botiga - Usuari"
+
+msgctxt "selection:sale.shop,sale_invoice_method:"
+msgid "On Fulfillment"
+msgstr "Segons l'enviament"
+
+msgctxt "selection:sale.shop,sale_invoice_method:"
+msgid "On Order"
+msgstr "Segons la comanda"
